@@ -83,6 +83,30 @@ return {
     }
   end,
   config = function(_, opts)
+    local guicursor
+    vim.api.nvim_create_autocmd({ "BufEnter", "WinEnter" }, {
+      group = vim.api.nvim_create_augroup("DropbarCursor", { clear = true }),
+      callback = function()
+        if vim.bo.filetype == "dropbar_menu" then
+          guicursor = guicursor or vim.o.guicursor
+          vim.o.guicursor = guicursor .. ",a:DropBarMenuCursor"
+          local win = vim.api.nvim_get_current_win()
+          vim.schedule(function()
+            if vim.api.nvim_win_is_valid(win) then
+              vim.api.nvim_win_call(
+                win,
+                function()
+                  vim.opt_local.winhl:append({ MiniIndentscopeSymbol = "Special", MiniIndentscopeSymbolOff = "Special" })
+                end
+              )
+            end
+          end)
+        elseif guicursor then
+          vim.o.guicursor = guicursor
+          guicursor = nil
+        end
+      end,
+    })
     vim.api.nvim_create_autocmd("LspRequest", {
       group = vim.api.nvim_create_augroup("DropbarReady", { clear = true }),
       callback = function(ev)

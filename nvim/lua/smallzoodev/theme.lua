@@ -6,6 +6,11 @@ vim.api.nvim_create_autocmd("ColorScheme", {
   callback = function()
     vim.api.nvim_set_hl(0, "Cursor", { fg = "bg", bg = "fg" })
     vim.api.nvim_set_hl(0, "lCursor", { link = "Cursor" })
+    vim.api.nvim_set_hl(0, "DropBarMenuHoverEntry", { link = "LspReferenceText" })
+    vim.api.nvim_set_hl(0, "DropBarMenuCurrentContext", { link = "Visual" })
+    vim.api.nvim_set_hl(0, "DropBarMenuHoverIcon", {})
+    vim.api.nvim_set_hl(0, "DropBarMenuCursor", { blend = 100, nocombine = true })
+    vim.api.nvim_set_hl(0, "DropBarIconUIPickPivot", { link = "Special" })
   end,
 })
 
