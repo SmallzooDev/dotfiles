@@ -125,6 +125,6 @@ return {
     require("dropbar").setup(opts)
   end,
   keys = {
-    { "<leader>d", function() require("dropbar.api").pick() end, desc = "Pick symbols in winbar" },
+    { "<leader>e", function() require("dropbar.api").pick() end, desc = "Pick symbols in winbar" },
   },
 }

@@ -10,40 +10,9 @@ local function load_disk(buf, file)
   reload_notify(("loaded from disk: %s"):format(vim.fn.fnamemodify(file, ":~:.")))
 end
 
-local function open_diff_scratch(buf, file)
-  if not vim.api.nvim_buf_is_valid(buf) then return end
-  local ok, disk_lines = pcall(vim.fn.readfile, file)
-  if not ok then
-    reload_notify("failed to read disk file: " .. file, vim.log.levels.ERROR)
-    return
-  end
-  local wins = vim.fn.win_findbuf(buf)
-  if #wins == 0 then
-    reload_notify("original buffer not visible", vim.log.levels.WARN)
-    return
-  end
-  vim.api.nvim_set_current_win(wins[1])
-  vim.cmd("diffthis")
-  vim.cmd("vnew")
-  local nbuf = vim.api.nvim_get_current_buf()
-  vim.bo[nbuf].buftype = "nofile"
-  vim.bo[nbuf].bufhidden = "wipe"
-  vim.bo[nbuf].swapfile = false
-  vim.api.nvim_buf_set_lines(nbuf, 0, -1, false, disk_lines)
-  vim.bo[nbuf].modifiable = false
-  local ft = vim.bo[buf].filetype
-  if ft and ft ~= "" then
-    vim.bo[nbuf].filetype = ft
-  end
-  pcall(vim.api.nvim_buf_set_name, nbuf, "disk://" .. vim.fn.fnamemodify(file, ":t"))
-  vim.cmd("diffthis")
-  vim.cmd("wincmd p")
-end
-
 local conflict_actions = {
   { label = "Load disk  (discard local edits)", run = load_disk },
-  { label = "Keep local (ignore disk)" },
-  { label = "Diff       (scratch split, manual)", run = open_diff_scratch },
+  { label = "Keep buffer (ignore disk)" },
 }
 local conflict_queue = {}
 local conflict_total = 0

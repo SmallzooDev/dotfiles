@@ -45,7 +45,7 @@ return {
     },
   },
   keys = {
-    { "<leader>e", function() require("snacks").explorer() end, desc = "Explorer" },
+    { "<leader>o", function() require("snacks").explorer() end, desc = "Explorer" },
     { "<leader>B", function() require("snacks").bufdelete() end, desc = "Delete Buffer" },
     { "<leader>gO", function() require("snacks").gitbrowse() end, desc = "Open in browser" },
     { "<leader>lg", function() require("snacks").lazygit() end, desc = "LazyGit" },
