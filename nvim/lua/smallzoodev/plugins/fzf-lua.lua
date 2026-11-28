@@ -18,7 +18,7 @@ return {
       function() require("fzf-lua").live_grep({ file_ignore_patterns = {}, no_ignore = true }) end,
       desc = "Live grep (incl. generated, gitignored)",
     },
-    { "<leader>b", "<cmd>FzfLua buffers<cr>", desc = "Find buffers" },
+    { "<leader><Tab>", "<cmd>FzfLua buffers<cr>", desc = "Find buffers" },
     { "<leader>/", "<cmd>FzfLua live_grep<cr>", desc = "Live grep" },
     { "<leader>?", "<cmd>FzfLua keymaps<cr>", desc = "Find keymaps" },
     { "<leader>'", "<cmd>FzfLua resume<cr>", desc = "Resume last picker" },
@@ -40,6 +40,16 @@ return {
     fzf.setup({
       file_icons = false,
       color_icons = false,
+      fzf_colors = true,
+      hls = {
+        path_colnr = "LineNr",
+        path_linenr = "LineNr",
+        buf_nr = "Number",
+        live_prompt = "Special",
+        live_sym = "Special",
+        tab_title = "Title",
+        tab_marker = "Special",
+      },
       winopts = {
         height = 0.85,
         width = 0.80,

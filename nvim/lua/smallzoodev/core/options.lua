@@ -34,6 +34,7 @@ opt.termguicolors = true
 opt.winborder = "rounded"
 
 opt.showmode = false
+opt.showtabline = 0
 opt.laststatus = 3
 
 opt.smoothscroll = true
