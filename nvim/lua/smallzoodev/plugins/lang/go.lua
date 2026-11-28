@@ -10,6 +10,7 @@ return {
     opts = {
       servers = {
         gopls = {
+          cmd = { "gopls", "-remote=auto", "-remote.listen.timeout=20m" },
           settings = {
             gopls = {
               usePlaceholders = true,

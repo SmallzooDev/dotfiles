@@ -1,5 +1,7 @@
 local opt = vim.opt
 
+opt.mouse = ""
+
 opt.relativenumber = true
 opt.number = true
 

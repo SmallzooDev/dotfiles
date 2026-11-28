@@ -63,6 +63,12 @@ keymap.set("n", "gp", function()
   else
     print("Opened " .. file)
   end
+  if package.loaded.dropbar then
+    require("dropbar.utils").bar.exec(
+      "del",
+      { buf = vim.api.nvim_get_current_buf(), win = vim.api.nvim_get_current_win() }
+    )
+  end
 end, { desc = "Go to file:line from clipboard or input" })
 
 for _, name in ipairs({ "W", "Q", "Wq", "WQ", "Wa", "WA", "Qa", "QA", "Wqa", "WQa", "WQA", "Xa", "XA" }) do

@@ -24,6 +24,7 @@ return {
         explorer = {
           hidden = true,
           ignored = true,
+          diagnostics = false,
           layout = {
             preset = "default",
             preview = false,
