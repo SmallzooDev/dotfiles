@@ -82,9 +82,7 @@ set argtextobj
 Plug 'kana/vim-textobj-entire'
 set textobj-entire
 
-" Function text-object              — replaces nvim treesitter @function (af/if)
-" Requires JetBrains plugin: IdeaVim FunctionTextObj
-set functiontextobj
+set functextobj
 
 " Mini.ai                           — replaces nvim mini.ai text-objects
 set mini-ai
@@ -117,9 +115,6 @@ nmap sb <Plug>(easymotion-b)
 " CORE KEYMAPS  (mirrors nvim/core/keymaps.lua)
 " =============================================================================
 
-" Insert-mode escape
-inoremap jk <Esc>
-
 " Increment / decrement number
 nnoremap <leader>+ <C-a>
 nnoremap <leader>- <C-x>
@@ -145,10 +140,10 @@ xnoremap <expr> j v:count == 0 ? 'gj' : 'j'
 xnoremap <expr> k v:count == 0 ? 'gk' : 'k'
 
 " Resize splits (nvim parity)
-nnoremap <C-Up>    <Action>(StretchSplitToTop)
-nnoremap <C-Down>  <Action>(StretchSplitToBottom)
-nnoremap <C-Left>  <Action>(StretchSplitToLeft)
-nnoremap <C-Right> <Action>(StretchSplitToRight)
+nmap <C-Up>    <Action>(StretchSplitToTop)
+nmap <C-Down>  <Action>(StretchSplitToBottom)
+nmap <C-Left>  <Action>(StretchSplitToLeft)
+nmap <C-Right> <Action>(StretchSplitToRight)
 
 " Esc clears hlsearch (nvim parity)
 nnoremap <Esc> :nohlsearch<CR>
@@ -169,18 +164,25 @@ xnoremap gl $
 xnoremap gs ^
 
 " U → redo  (nvim parity)
-nnoremap U <Action>(Redo)
+nmap U <Action>(Redo)
 
 " <C-r> → reload from disk  (closest to nvim's checktime + LSP restart)
-nnoremap <C-r> <Action>(Synchronize)
+nmap <C-r> <Action>(Synchronize)
 
 " Toggle word-wrap
 nmap <leader>uw <Action>(EditorToggleUseSoftWraps)
+
+nnoremap zf zc
+nnoremap zu zo
+nnoremap zU zR
+nnoremap <leader>z za
 
 " Disable F1 help (nvim parity)
 nmap <F1> <Nop>
 xmap <F1> <Nop>
 inoremap <F1> !
+nnoremap s <Nop>
+xnoremap s <Nop>
 
 " =============================================================================
 " CMD-LINE TYPO ALIASES  (nvim parity: W, Q, Wq, Qa, ...)
@@ -216,16 +218,11 @@ xmap K       <Action>(MoveStatementUp)
 xmap <S-h>   <Action>(MoveElementLeft)
 xmap <S-l>   <Action>(MoveElementRight)
 
-" =============================================================================
-" MINI.SURROUND ALIASES  (nvim mini.surround used sa/sd/sh/sr/sn)
-" Built on top of vim-surround. `s` is no longer NOPed — surround owns it.
-" =============================================================================
-
-nmap sa  ys
-nmap saa yss
-xmap sa  S
-nmap sd  ds
-nmap sr  cs
+nmap ms  ys
+nmap mss yss
+xmap ms  S
+nmap md  ds
+nmap mr  cs
 
 " =============================================================================
 " TREESITTER INCREMENTAL SELECTION PARITY
@@ -241,8 +238,8 @@ xmap <BS> <Action>(EditorUnSelectWord)
 " =============================================================================
 
 nmap gd <Action>(GotoDeclaration)
-nmap gD <Action>(GotoTypeDeclaration)
-nmap gR <Action>(FindUsages)
+nmap gD <Action>(GotoDeclarationOnly)
+nmap gr <Action>(FindUsages)
 nmap gi <Action>(GotoImplementation)
 nmap gt <Action>(GotoTypeDeclaration)
 nmap gI <Action>(GotoSuperMethod)
@@ -265,8 +262,8 @@ nmap ]] <Action>(VcsShowNextChangeMarker)
 " Function navigation (nvim treesitter: [m/]m)
 nmap [m <Action>(MethodUp)
 nmap ]m <Action>(MethodDown)
-omap [m :action MethodUp<CR>
-omap ]m :action MethodDown<CR>
+omap [m <Action>(MethodUp)
+omap ]m <Action>(MethodDown)
 
 " Reference navigation under caret (nvim snacks: ]h/[h)
 nmap ]h <Action>(GotoNextElementUnderCaretUsage)
@@ -291,14 +288,20 @@ nmap <leader>fd <Action>(ActivateProblemsViewToolWindow)
 nmap <leader>fD <Action>(ActivateProblemsViewToolWindow)
 
 " Buffers / structure / symbols
-nmap <leader>b  <Action>(Switcher)
+nmap <leader><Tab> <Action>(Switcher)
 nmap <leader>B  <Action>(CloseContent)
 nmap <leader>s  <Action>(FileStructurePopup)
 nmap <leader>S  <Action>(GotoSymbol)
 
-" Project view explorer (nvim neo-tree parity)
-nmap <leader>e  <Action>(ActivateProjectToolWindow)
+nmap <leader>o  <Action>(ActivateProjectToolWindow)
+nmap <leader>e  <Action>(ShowNavBar)
 nmap <leader>E  <Action>(SelectInProjectView)
+
+nmap <leader>dd  <Action>(ActivateCommitToolWindow)
+nmap <leader>df  <Action>(Compare.SameVersion)
+nmap <leader>dh  <Action>(Vcs.ShowTabbedFileHistory)
+nmap <leader>dH  <Action>(Vcs.Show.Log)
+nmap <leader>dmm <Action>(Git.ResolveConflicts)
 
 " =============================================================================
 " <leader>g  — GIT  (nvim gitsigns + snacks.gitbrowse)
@@ -333,23 +336,18 @@ nmap <leader>xq <Action>(ActivateMessagesToolWindow)
 nmap <leader>xl <Action>(ActivateMessagesToolWindow)
 nmap <leader>xt <Action>(ActivateTODOToolWindow)
 
-" =============================================================================
-" <leader>d  — DEBUG  (nvim DAP parity)
-" =============================================================================
-
-nmap <leader>dc <Action>(Resume)
-nmap <leader>dg <Action>(RunToCursor)
-nmap <leader>db <Action>(ToggleLineBreakpoint)
-nmap <leader>dB <Action>(EditBreakpoint)
-nmap <leader>di <Action>(StepInto)
-nmap <leader>do <Action>(StepOver)
-nmap <leader>dO <Action>(StepOut)
-nmap <leader>dt <Action>(Stop)
-nmap <leader>du <Action>(ActivateDebugToolWindow)
-nmap <leader>de <Action>(QuickEvaluateExpression)
-xmap <leader>de <Action>(EvaluateExpression)
-nmap <leader>dr <Action>(JShell.Console)
-nmap <leader>dl <Action>(Debug)
+nmap <leader>Dc <Action>(Resume)
+nmap <leader>Dg <Action>(RunToCursor)
+nmap <leader>Db <Action>(ToggleLineBreakpoint)
+nmap <leader>DB <Action>(EditBreakpoint)
+nmap <leader>Di <Action>(StepInto)
+nmap <leader>Do <Action>(StepOver)
+nmap <leader>DO <Action>(StepOut)
+nmap <leader>Dt <Action>(Stop)
+nmap <leader>Du <Action>(ActivateDebugToolWindow)
+nmap <leader>De <Action>(QuickEvaluateExpression)
+xmap <leader>De <Action>(EvaluateExpression)
+nmap <leader>Dl <Action>(Debug)
 
 " =============================================================================
 " <leader>n / <leader>p  — TREESITTER SWAPS  (nvim swap.next/prev)
@@ -357,10 +355,8 @@ nmap <leader>dl <Action>(Debug)
 
 nmap <leader>na <Action>(MoveElementRight)
 nmap <leader>nm <Action>(MoveStatementDown)
-nmap <leader>n: <Action>(MoveElementRight)
 nmap <leader>pa <Action>(MoveElementLeft)
 nmap <leader>pm <Action>(MoveStatementUp)
-nmap <leader>p: <Action>(MoveElementLeft)
 
 " =============================================================================
 " <leader>m  — FORMAT  (nvim conform.nvim)
@@ -388,14 +384,6 @@ nmap <leader>lR :source ~/.ideavimrc<CR>
 nmap <leader>un <Action>(ClearAllNotifications)
 nmap <leader>uh <Action>(ActivateNotificationsToolWindow)
 " <leader>uw is defined above (toggle wrap)
-
-" =============================================================================
-" <leader>o  — OUTLINE  (nvim aerial.nvim parity)
-" =============================================================================
-
-nmap <leader>o <Action>(ActivateStructureToolWindow)
-nmap ]a        <Action>(MethodDown)
-nmap [a        <Action>(MethodUp)
 
 " =============================================================================
 " <leader>O  — OBSIDIAN
