@@ -31,6 +31,7 @@ alias pd=popd
 alias cdp='cd ~/public_vault'
 alias cds='cd ~/private_vault'
 alias cdd='cd ~/dotfiles'
+alias cda='cd ~/agent-config/'
 
 # Editor
 code () { VSCODE_CWD="$PWD" open -n -b "com.microsoft.VSCode" --args $* ;}
