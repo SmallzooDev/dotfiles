@@ -1,0 +1,21 @@
+id = "vault-label"
+name = "Vault Label"
+version = "0.1.0"
+min_herdr_version = "0.8.2"
+description = "Name spaces and agents after the vault folder they work on"
+platforms = ["macos", "linux"]
+
+[[startup]]
+command = ["python3", "vault-label.py"]
+
+[[events]]
+on = "pane.agent_detected"
+command = ["python3", "vault-label.py"]
+
+[[events]]
+on = "pane.agent_status_changed"
+command = ["python3", "vault-label.py"]
+
+[[events]]
+on = "pane.closed"
+command = ["python3", "vault-label.py"]
