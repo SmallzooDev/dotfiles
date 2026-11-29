@@ -307,13 +307,9 @@ nmap <leader>dmm <Action>(Git.ResolveConflicts)
 " <leader>g  — GIT  (nvim gitsigns + snacks.gitbrowse)
 " =============================================================================
 
-nmap <leader>gs  <Action>(Git.Stage)
 nmap <leader>gr  <Action>(Vcs.RollbackChangedLines)
-xmap <leader>gs  <Action>(Git.Stage)
 xmap <leader>gr  <Action>(Vcs.RollbackChangedLines)
-nmap <leader>gS  <Action>(ChangesView.AddUnversioned)
 nmap <leader>gR  <Action>(ChangesView.Revert)
-nmap <leader>gu  <Action>(Vcs.RollbackChangedLines)
 nmap <leader>gp  <Action>(VcsShowCurrentChangeMarker)
 nmap <leader>gb  <Action>(Annotate)
 nmap <leader>gB  <Action>(Annotate)
