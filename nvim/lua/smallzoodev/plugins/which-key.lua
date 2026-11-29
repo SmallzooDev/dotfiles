@@ -22,6 +22,7 @@ return {
       { "<leader>g", group = "Git" },
       { "<leader>f", group = "Find" },
       { "<leader>d", group = "Diff" },
+      { "<leader>dm", group = "Merge" },
       { "<leader>D", group = "Debug" },
       { "<leader>l", group = "LSP" },
       { "<leader>u", group = "UI" },
