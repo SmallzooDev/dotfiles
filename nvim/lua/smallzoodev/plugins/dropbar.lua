@@ -2,29 +2,10 @@ return {
   "Bekaboo/dropbar.nvim",
   lazy = false,
   opts = function()
-    local enable = require("dropbar.configs").opts.bar.enable
     local default_sources = require("dropbar.configs").opts.bar.sources
     return {
       bar = {
         update_events = { win = { "CursorMoved", "WinResized", "BufEnter", "WinEnter" } },
-        enable = function(buf, win, info)
-          if not enable(buf, win, info) then
-            return false
-          end
-          local path = vim.api.nvim_buf_get_name(buf)
-          if path:match("^/tmp/zsh[^/]+%.zsh$") or path:match("^/private/tmp/zsh[^/]+%.zsh$") then
-            return false
-          end
-          if vim.bo[buf].filetype == "markdown" then
-            local home = vim.env.HOME
-            if
-              not vim.startswith(path, home .. "/private_vault/") and not vim.startswith(path, home .. "/public_vault/")
-            then
-              return false
-            end
-          end
-          return true
-        end,
         sources = function(buf, win)
           local ft = vim.bo[buf].filetype
           if
