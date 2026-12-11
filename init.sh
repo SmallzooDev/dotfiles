@@ -58,6 +58,9 @@ mkdir -p ~/.config/herdr
 create_symlink "$HOME/dotfiles/herdr/config.toml" ~/.config/herdr/config.toml
 mkdir -p "$HOME/Library/Application Support/lazygit"
 create_symlink "$HOME/dotfiles/lazygit/config.yml" "$HOME/Library/Application Support/lazygit/config.yml"
+mkdir -p ~/.config/bat/themes
+create_symlink "$HOME/dotfiles/colorscheme/rose-pine/rose-pine.tmTheme" ~/.config/bat/themes/rose-pine.tmTheme
+bat cache --build
 
 [ -e "$HOME/dotfiles/colorscheme/current" ] || ln -sfn rose-pine "$HOME/dotfiles/colorscheme/current"
 "$HOME/dotfiles/colorscheme/bin/theme" "$(basename "$(readlink "$HOME/dotfiles/colorscheme/current")")" >/dev/null 2>&1 || true
