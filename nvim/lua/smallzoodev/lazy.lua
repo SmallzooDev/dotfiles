@@ -17,9 +17,6 @@ require("lazy").setup({
     { import = "smallzoodev.plugins.lsp" },
     { import = "smallzoodev.plugins.lang" },
   },
-  install = {
-    colorscheme = { "rose-pine", "catppuccin-mocha", "tokyonight" },
-  },
   change_detection = {
     notify = false,
   },

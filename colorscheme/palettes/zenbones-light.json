@@ -1,0 +1,165 @@
+{
+  "highlights": {
+    "@function.builtin": {
+      "fg": "#4f5e68"
+    },
+    "@keyword.exception": {
+      "fg": "#2c363c"
+    },
+    "@keyword.return": {
+      "fg": "#2c363c"
+    },
+    "@string.escape": {
+      "fg": "#4f5e68"
+    },
+    "@type.builtin": {
+      "fg": "#6a5549"
+    },
+    "@variable.parameter": {
+      "fg": "#44525b"
+    },
+    "Boolean": {
+      "fg": "#2c363c"
+    },
+    "Comment": {
+      "fg": "#948985"
+    },
+    "Constant": {
+      "fg": "#556570"
+    },
+    "CursorLine": {
+      "bg": "#e9e4e2"
+    },
+    "Delimiter": {
+      "fg": "#8e817b"
+    },
+    "DiagnosticError": {
+      "fg": "#a8334c"
+    },
+    "DiagnosticHint": {
+      "fg": "#88507d"
+    },
+    "DiagnosticInfo": {
+      "fg": "#286486"
+    },
+    "DiagnosticWarn": {
+      "fg": "#944927"
+    },
+    "DiffAdd": {
+      "bg": "#cbe5b8"
+    },
+    "DiffChange": {
+      "bg": "#d4dee7"
+    },
+    "DiffDelete": {
+      "bg": "#ebd8da"
+    },
+    "DiffText": {
+      "bg": "#a9bed1",
+      "fg": "#2c363c"
+    },
+    "Error": {
+      "fg": "#a8334c"
+    },
+    "Function": {
+      "fg": "#2c363c"
+    },
+    "Identifier": {
+      "fg": "#44525b"
+    },
+    "Keyword": {
+      "fg": "#2c363c"
+    },
+    "LineNr": {
+      "fg": "#a4968f"
+    },
+    "Normal": {
+      "bg": "#f0edec",
+      "fg": "#2c363c"
+    },
+    "NormalFloat": {
+      "bg": "#ddd6d3"
+    },
+    "Number": {
+      "fg": "#556570"
+    },
+    "Operator": {
+      "fg": "#14161b"
+    },
+    "PreProc": {
+      "fg": "#2c363c"
+    },
+    "Special": {
+      "fg": "#4f5e68"
+    },
+    "Statement": {
+      "fg": "#2c363c"
+    },
+    "StatusLine": {
+      "bg": "#d6cdc9",
+      "fg": "#2c363c"
+    },
+    "String": {
+      "fg": "#556570"
+    },
+    "Type": {
+      "fg": "#6a5549"
+    },
+    "Visual": {
+      "bg": "#cbd9e3"
+    }
+  },
+  "name": "zenbones-light",
+  "nvim": {
+    "background": "light",
+    "family": "zenbones",
+    "scheme": "zenbones"
+  },
+  "palette": {
+    "bg": "#f0edec",
+    "bg1": "#cfc1ba",
+    "bg_bright": "#f8f6f5",
+    "bg_dim": "#e8e4e3",
+    "blossom": "#88507d",
+    "blossom1": "#7b3b70",
+    "fg": "#2c363c",
+    "fg1": "#4f5e68",
+    "leaf": "#4f6c31",
+    "leaf1": "#3f5a22",
+    "rose": "#a8334c",
+    "rose1": "#94253e",
+    "sky": "#3b8992",
+    "sky1": "#2b747c",
+    "water": "#286486",
+    "water1": "#1d5573",
+    "wood": "#944927",
+    "wood1": "#803d1c"
+  },
+  "terminal": {
+    "ansi": [
+      "#f0edec",
+      "#a8334c",
+      "#4f6c31",
+      "#944927",
+      "#286486",
+      "#88507d",
+      "#3b8992",
+      "#2c363c",
+      "#cfc1ba",
+      "#94253e",
+      "#3f5a22",
+      "#803d1c",
+      "#1d5573",
+      "#7b3b70",
+      "#2b747c",
+      "#4f5e68"
+    ],
+    "background": "#f0edec",
+    "cursor": "#2c363c",
+    "foreground": "#2c363c",
+    "indexed": {},
+    "selection_background": "#cbd9e3",
+    "selection_foreground": "#2c363c"
+  },
+  "terminal_source": "extras/ghostty/zenbones_light"
+}

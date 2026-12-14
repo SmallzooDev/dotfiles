@@ -51,8 +51,7 @@ node_modules/
 tmp/
 temp/
 
-# colorscheme active-theme state (untracked; lazy-created by init.sh / theme)
-colorscheme/current
+nvim/theme.lua
 
 # Claude
 CLAUDE.md

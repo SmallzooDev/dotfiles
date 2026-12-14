@@ -1,0 +1,165 @@
+{
+  "highlights": {
+    "@function.builtin": {
+      "fg": "#415934"
+    },
+    "@keyword.exception": {
+      "fg": "#202e18"
+    },
+    "@keyword.return": {
+      "fg": "#202e18"
+    },
+    "@string.escape": {
+      "fg": "#415934"
+    },
+    "@type.builtin": {
+      "fg": "#495c4c"
+    },
+    "@variable.parameter": {
+      "fg": "#364a2a"
+    },
+    "Boolean": {
+      "fg": "#202e18"
+    },
+    "Comment": {
+      "fg": "#878d88"
+    },
+    "Constant": {
+      "fg": "#476038"
+    },
+    "CursorLine": {
+      "bg": "#dae5db"
+    },
+    "Delimiter": {
+      "fg": "#7b837c"
+    },
+    "DiagnosticError": {
+      "fg": "#a8334c"
+    },
+    "DiagnosticHint": {
+      "fg": "#88507d"
+    },
+    "DiagnosticInfo": {
+      "fg": "#286486"
+    },
+    "DiagnosticWarn": {
+      "fg": "#944927"
+    },
+    "DiffAdd": {
+      "bg": "#c8e2b5"
+    },
+    "DiffChange": {
+      "bg": "#d1dbe5"
+    },
+    "DiffDelete": {
+      "bg": "#ead5d7"
+    },
+    "DiffText": {
+      "bg": "#a6bbcf",
+      "fg": "#202e18"
+    },
+    "Error": {
+      "fg": "#a8334c"
+    },
+    "Function": {
+      "fg": "#202e18"
+    },
+    "Identifier": {
+      "fg": "#364a2a"
+    },
+    "Keyword": {
+      "fg": "#202e18"
+    },
+    "LineNr": {
+      "fg": "#8f9890"
+    },
+    "Normal": {
+      "bg": "#e5ede6",
+      "fg": "#202e18"
+    },
+    "NormalFloat": {
+      "bg": "#cddbcf"
+    },
+    "Number": {
+      "fg": "#476038"
+    },
+    "Operator": {
+      "fg": "#14161b"
+    },
+    "PreProc": {
+      "fg": "#202e18"
+    },
+    "Special": {
+      "fg": "#415934"
+    },
+    "Statement": {
+      "fg": "#202e18"
+    },
+    "StatusLine": {
+      "bg": "#c2cfc4",
+      "fg": "#202e18"
+    },
+    "String": {
+      "fg": "#476038"
+    },
+    "Type": {
+      "fg": "#495c4c"
+    },
+    "Visual": {
+      "bg": "#ade48c"
+    }
+  },
+  "name": "neobones-light",
+  "nvim": {
+    "background": "light",
+    "family": "zenbones",
+    "scheme": "neobones"
+  },
+  "palette": {
+    "bg": "#e5ede6",
+    "bg1": "#b3c6b6",
+    "bg_bright": "#eff5f0",
+    "bg_dim": "#dbe5dc",
+    "blossom": "#88507d",
+    "blossom1": "#7b3b70",
+    "fg": "#202e18",
+    "fg1": "#415934",
+    "leaf": "#567a30",
+    "leaf1": "#3f5a22",
+    "rose": "#a8334c",
+    "rose1": "#94253e",
+    "sky": "#3b8992",
+    "sky1": "#2b747c",
+    "water": "#286486",
+    "water1": "#1d5573",
+    "wood": "#944927",
+    "wood1": "#803d1c"
+  },
+  "terminal": {
+    "ansi": [
+      "#e5ede6",
+      "#a8334c",
+      "#567a30",
+      "#944927",
+      "#286486",
+      "#88507d",
+      "#3b8992",
+      "#202e18",
+      "#b3c6b6",
+      "#94253e",
+      "#3f5a22",
+      "#803d1c",
+      "#1d5573",
+      "#7b3b70",
+      "#2b747c",
+      "#415934"
+    ],
+    "background": "#e5ede6",
+    "cursor": "#202e18",
+    "foreground": "#202e18",
+    "indexed": {},
+    "selection_background": "#ade48c",
+    "selection_foreground": "#202e18"
+  },
+  "terminal_source": "extras/ghostty/neobones_light"
+}

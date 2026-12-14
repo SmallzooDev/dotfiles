@@ -1,0 +1,166 @@
+{
+  "highlights": {
+    "@function.builtin": {
+      "fg": "#5795a0"
+    },
+    "@keyword.exception": {
+      "fg": "#286a84"
+    },
+    "@keyword.return": {
+      "fg": "#286a84"
+    },
+    "@string.escape": {
+      "fg": "#5795a0"
+    },
+    "@type.builtin": {
+      "fg": "#57527a"
+    },
+    "@variable.parameter": {
+      "fg": "#935855"
+    },
+    "Boolean": {
+      "fg": "#724341"
+    },
+    "Comment": {
+      "fg": "#a18e72"
+    },
+    "Constant": {
+      "fg": "#ab6763"
+    },
+    "CursorLine": {
+      "bg": "#f7ece0"
+    },
+    "Delimiter": {
+      "fg": "#9b835d"
+    },
+    "DiagnosticError": {
+      "fg": "#b5637a"
+    },
+    "DiagnosticHint": {
+      "fg": "#917ba9"
+    },
+    "DiagnosticInfo": {
+      "fg": "#5795a0"
+    },
+    "DiagnosticWarn": {
+      "fg": "#ec9d33"
+    },
+    "DiffAdd": {
+      "bg": "#dde7ed"
+    },
+    "DiffChange": {
+      "bg": "#d6e9ed"
+    },
+    "DiffDelete": {
+      "bg": "#f0e2e5"
+    },
+    "DiffText": {
+      "bg": "#a8c9d1",
+      "fg": "#724341"
+    },
+    "Error": {
+      "fg": "#b5637a"
+    },
+    "Function": {
+      "fg": "#724341"
+    },
+    "Identifier": {
+      "fg": "#935855"
+    },
+    "Keyword": {
+      "fg": "#286a84"
+    },
+    "LineNr": {
+      "fg": "#b69a6e"
+    },
+    "Normal": {
+      "bg": "#fbf6f0",
+      "fg": "#724341"
+    },
+    "NormalFloat": {
+      "bg": "#f1ddc3"
+    },
+    "Number": {
+      "fg": "#ab6763"
+    },
+    "Operator": {
+      "fg": "#14161b"
+    },
+    "PreProc": {
+      "fg": "#286a84"
+    },
+    "Special": {
+      "fg": "#5795a0"
+    },
+    "Statement": {
+      "fg": "#286a84"
+    },
+    "StatusLine": {
+      "bg": "#ecd0a9",
+      "fg": "#724341"
+    },
+    "String": {
+      "fg": "#ab6763"
+    },
+    "Type": {
+      "fg": "#57527a"
+    },
+    "Visual": {
+      "bg": "#eadddc"
+    }
+  },
+  "name": "rosebones-light",
+  "nvim": {
+    "background": "light",
+    "family": "zenbones",
+    "scheme": "rosebones"
+  },
+  "palette": {
+    "bg": "#fbf6f0",
+    "bg1": "#e8c48b",
+    "bg_bright": "#ffffff",
+    "bg_dim": "#f6ece1",
+    "blossom": "#917ba9",
+    "blossom1": "#855aac",
+    "fg": "#724341",
+    "fg1": "#a4635f",
+    "leaf": "#286a84",
+    "leaf1": "#1c5970",
+    "rose": "#b5637a",
+    "rose1": "#a54a66",
+    "sky": "#5795a0",
+    "sky1": "#407d88",
+    "text": "#57527a",
+    "water": "#5795a0",
+    "water1": "#407d88",
+    "wood": "#ec9d33",
+    "wood1": "#c68223"
+  },
+  "terminal": {
+    "ansi": [
+      "#fbf6f0",
+      "#b5637a",
+      "#286a84",
+      "#ec9d33",
+      "#5795a0",
+      "#917ba9",
+      "#5795a0",
+      "#724341",
+      "#e8c48b",
+      "#a54a66",
+      "#1c5970",
+      "#c68223",
+      "#407d88",
+      "#855aac",
+      "#407d88",
+      "#a4635f"
+    ],
+    "background": "#fbf6f0",
+    "cursor": "#724341",
+    "foreground": "#724341",
+    "indexed": {},
+    "selection_background": "#eadddc",
+    "selection_foreground": "#724341"
+  },
+  "terminal_source": "extras/ghostty/rosebones_light"
+}

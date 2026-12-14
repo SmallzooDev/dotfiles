@@ -1,0 +1,165 @@
+{
+  "highlights": {
+    "@function.builtin": {
+      "fg": "#6e7f88"
+    },
+    "@keyword.exception": {
+      "fg": "#8da200"
+    },
+    "@keyword.return": {
+      "fg": "#8da200"
+    },
+    "@string.escape": {
+      "fg": "#6e7f88"
+    },
+    "@type.builtin": {
+      "fg": "#3a94c4"
+    },
+    "@variable.parameter": {
+      "fg": "#63727a"
+    },
+    "Boolean": {
+      "fg": "#4f5b62"
+    },
+    "Comment": {
+      "fg": "#9a9071"
+    },
+    "Constant": {
+      "fg": "#73848d"
+    },
+    "CursorLine": {
+      "bg": "#f6ebc8"
+    },
+    "Delimiter": {
+      "fg": "#92865b"
+    },
+    "DiagnosticError": {
+      "fg": "#f85550"
+    },
+    "DiagnosticHint": {
+      "fg": "#df69ba"
+    },
+    "DiagnosticInfo": {
+      "fg": "#3a94c4"
+    },
+    "DiagnosticWarn": {
+      "fg": "#dea000"
+    },
+    "DiffAdd": {
+      "bg": "#dde7bd"
+    },
+    "DiffChange": {
+      "bg": "#dce3eb"
+    },
+    "DiffDelete": {
+      "bg": "#eedfdf"
+    },
+    "DiffText": {
+      "bg": "#b0c3d4",
+      "fg": "#4f5b62"
+    },
+    "Error": {
+      "fg": "#f85550"
+    },
+    "Function": {
+      "fg": "#4f5b62"
+    },
+    "Identifier": {
+      "fg": "#63727a"
+    },
+    "Keyword": {
+      "fg": "#8da200"
+    },
+    "LineNr": {
+      "fg": "#a99b6a"
+    },
+    "Normal": {
+      "bg": "#faf3e1",
+      "fg": "#4f5b62"
+    },
+    "NormalFloat": {
+      "bg": "#f0dc99"
+    },
+    "Number": {
+      "fg": "#73848d"
+    },
+    "Operator": {
+      "fg": "#14161b"
+    },
+    "PreProc": {
+      "fg": "#36a87e"
+    },
+    "Special": {
+      "fg": "#6e7f88"
+    },
+    "Statement": {
+      "fg": "#8da200"
+    },
+    "StatusLine": {
+      "bg": "#e3d191",
+      "fg": "#4f5b62"
+    },
+    "String": {
+      "fg": "#73848d"
+    },
+    "Type": {
+      "fg": "#3a94c4"
+    },
+    "Visual": {
+      "bg": "#d3dfe6"
+    }
+  },
+  "name": "forestbones-light",
+  "nvim": {
+    "background": "light",
+    "family": "zenbones",
+    "scheme": "forestbones"
+  },
+  "palette": {
+    "bg": "#faf3e1",
+    "bg1": "#dbc988",
+    "bg_bright": "#fefcf8",
+    "bg_dim": "#f5ebcc",
+    "blossom": "#df69ba",
+    "blossom1": "#ca43a3",
+    "fg": "#4f5b62",
+    "fg1": "#6e7f88",
+    "leaf": "#8da200",
+    "leaf1": "#758700",
+    "rose": "#f85550",
+    "rose1": "#e6271c",
+    "sky": "#36a87e",
+    "sky1": "#258c67",
+    "water": "#3a94c4",
+    "water1": "#297ca6",
+    "wood": "#dea000",
+    "wood1": "#b98500"
+  },
+  "terminal": {
+    "ansi": [
+      "#faf3e1",
+      "#f85550",
+      "#8da200",
+      "#dea000",
+      "#3a94c4",
+      "#df69ba",
+      "#36a87e",
+      "#4f5b62",
+      "#dbc988",
+      "#e6271c",
+      "#758700",
+      "#b98500",
+      "#297ca6",
+      "#ca43a3",
+      "#258c67",
+      "#6e7f88"
+    ],
+    "background": "#faf3e1",
+    "cursor": "#4f5b62",
+    "foreground": "#4f5b62",
+    "indexed": {},
+    "selection_background": "#d3dfe6",
+    "selection_foreground": "#4f5b62"
+  },
+  "terminal_source": "extras/ghostty/forestbones_light"
+}

@@ -1,0 +1,173 @@
+{
+  "highlights": {
+    "@function.builtin": {
+      "fg": "#ef9f76"
+    },
+    "@keyword.exception": {
+      "fg": "#ca9ee6"
+    },
+    "@keyword.return": {
+      "fg": "#ca9ee6"
+    },
+    "@string.escape": {
+      "fg": "#f4b8e4"
+    },
+    "@type.builtin": {
+      "fg": "#ca9ee6"
+    },
+    "@variable.parameter": {
+      "fg": "#ea999c"
+    },
+    "Boolean": {
+      "fg": "#ef9f76"
+    },
+    "Comment": {
+      "fg": "#949cbb"
+    },
+    "Constant": {
+      "fg": "#ef9f76"
+    },
+    "CursorLine": {
+      "bg": "#3b3f52"
+    },
+    "Delimiter": {
+      "fg": "#949cbb"
+    },
+    "DiagnosticError": {
+      "fg": "#e78284"
+    },
+    "DiagnosticHint": {
+      "fg": "#81c8be"
+    },
+    "DiagnosticInfo": {
+      "fg": "#99d1db"
+    },
+    "DiagnosticWarn": {
+      "fg": "#e5c890"
+    },
+    "DiffAdd": {
+      "bg": "#455052"
+    },
+    "DiffChange": {
+      "bg": "#363c52"
+    },
+    "DiffDelete": {
+      "bg": "#514251"
+    },
+    "DiffText": {
+      "bg": "#4c5778"
+    },
+    "Error": {
+      "fg": "#e78284"
+    },
+    "Function": {
+      "fg": "#8caaee"
+    },
+    "Identifier": {
+      "fg": "#eebebe"
+    },
+    "Keyword": {
+      "fg": "#ca9ee6"
+    },
+    "LineNr": {
+      "fg": "#51576d"
+    },
+    "Normal": {
+      "bg": "#303446",
+      "fg": "#c6d0f5"
+    },
+    "NormalFloat": {
+      "bg": "#292c3c",
+      "fg": "#c6d0f5"
+    },
+    "Number": {
+      "fg": "#ef9f76"
+    },
+    "Operator": {
+      "fg": "#99d1db"
+    },
+    "PreProc": {
+      "fg": "#f4b8e4"
+    },
+    "Special": {
+      "fg": "#f4b8e4"
+    },
+    "Statement": {
+      "fg": "#ca9ee6"
+    },
+    "StatusLine": {
+      "bg": "#292c3c",
+      "fg": "#c6d0f5"
+    },
+    "String": {
+      "fg": "#a6d189"
+    },
+    "Type": {
+      "fg": "#e5c890"
+    },
+    "Visual": {
+      "bg": "#51576d"
+    }
+  },
+  "name": "catppuccin-frappe",
+  "nvim": {
+    "background": "dark",
+    "family": "catppuccin",
+    "scheme": "catppuccin-frappe"
+  },
+  "palette": {
+    "base": "#303446",
+    "blue": "#8caaee",
+    "crust": "#232634",
+    "flamingo": "#eebebe",
+    "green": "#a6d189",
+    "lavender": "#babbf1",
+    "mantle": "#292c3c",
+    "maroon": "#ea999c",
+    "mauve": "#ca9ee6",
+    "overlay0": "#737994",
+    "overlay1": "#838ba7",
+    "overlay2": "#949cbb",
+    "peach": "#ef9f76",
+    "pink": "#f4b8e4",
+    "red": "#e78284",
+    "rosewater": "#f2d5cf",
+    "sapphire": "#85c1dc",
+    "sky": "#99d1db",
+    "subtext0": "#a5adce",
+    "subtext1": "#b5bfe2",
+    "surface0": "#414559",
+    "surface1": "#51576d",
+    "surface2": "#626880",
+    "teal": "#81c8be",
+    "text": "#c6d0f5",
+    "yellow": "#e5c890"
+  },
+  "terminal": {
+    "ansi": [
+      "#737994",
+      "#e78284",
+      "#a6d189",
+      "#e5c890",
+      "#8caaee",
+      "#f4b8e4",
+      "#99d1db",
+      "#c6d0f5",
+      "#838ba7",
+      "#e78284",
+      "#a6d189",
+      "#e5c890",
+      "#8caaee",
+      "#f4b8e4",
+      "#99d1db",
+      "#c6d0f5"
+    ],
+    "background": "#303446",
+    "cursor": "#c6d0f5",
+    "foreground": "#c6d0f5",
+    "indexed": {},
+    "selection_background": "#51576d",
+    "selection_foreground": "#c6d0f5"
+  },
+  "terminal_source": null
+}

@@ -1,0 +1,161 @@
+{
+  "highlights": {
+    "@function.builtin": {
+      "fg": "#5ea1ff"
+    },
+    "@keyword.exception": {
+      "fg": "#ffbd5e"
+    },
+    "@keyword.return": {
+      "fg": "#ffbd5e"
+    },
+    "@string.escape": {
+      "fg": "#ff5ea0"
+    },
+    "@type.builtin": {
+      "fg": "#d45edd"
+    },
+    "@variable.parameter": {
+      "fg": "#ffffff"
+    },
+    "Boolean": {
+      "fg": "#5ef1ff"
+    },
+    "Comment": {
+      "fg": "#7b8496"
+    },
+    "Constant": {
+      "fg": "#ff5ea0"
+    },
+    "CursorLine": {
+      "bg": "#3c4048"
+    },
+    "Delimiter": {
+      "fg": "#ffffff"
+    },
+    "DiagnosticError": {
+      "fg": "#ff6e5e"
+    },
+    "DiagnosticHint": {
+      "fg": "#5ef1ff"
+    },
+    "DiagnosticInfo": {
+      "fg": "#5ea1ff"
+    },
+    "DiagnosticWarn": {
+      "fg": "#f1ff5e"
+    },
+    "DiffAdd": {
+      "bg": "#24462a"
+    },
+    "DiffChange": {
+      "bg": "#243347"
+    },
+    "DiffDelete": {
+      "bg": "#442927"
+    },
+    "DiffText": {
+      "bg": "#443827"
+    },
+    "Error": {
+      "fg": "#ff6e5e"
+    },
+    "Function": {
+      "fg": "#5ea1ff"
+    },
+    "Identifier": {
+      "fg": "#ffffff"
+    },
+    "Keyword": {
+      "fg": "#ffbd5e"
+    },
+    "LineNr": {
+      "fg": "#4f535a"
+    },
+    "Normal": {
+      "bg": "#16181a",
+      "fg": "#ffffff"
+    },
+    "NormalFloat": {
+      "bg": "#16181a",
+      "fg": "#ffffff"
+    },
+    "Number": {
+      "fg": "#ffbd5e"
+    },
+    "Operator": {
+      "fg": "#bd5eff"
+    },
+    "PreProc": {
+      "fg": "#5ef1ff"
+    },
+    "Special": {
+      "fg": "#ff5ea0"
+    },
+    "Statement": {
+      "fg": "#ff5ef1"
+    },
+    "StatusLine": {
+      "bg": "#16181a",
+      "fg": "#ffffff"
+    },
+    "String": {
+      "fg": "#5eff6c"
+    },
+    "Type": {
+      "fg": "#bd5eff"
+    },
+    "Visual": {
+      "bg": "#3c4048"
+    }
+  },
+  "name": "cyberdream",
+  "nvim": {
+    "background": "dark",
+    "family": "cyberdream",
+    "scheme": "cyberdream"
+  },
+  "palette": {
+    "bg": "#16181a",
+    "bg_alt": "#1e2124",
+    "bg_highlight": "#3c4048",
+    "blue": "#5ea1ff",
+    "cyan": "#5ef1ff",
+    "fg": "#ffffff",
+    "green": "#5eff6c",
+    "grey": "#7b8496",
+    "magenta": "#ff5ef1",
+    "orange": "#ffbd5e",
+    "pink": "#ff5ea0",
+    "purple": "#bd5eff",
+    "red": "#ff6e5e",
+    "yellow": "#f1ff5e"
+  },
+  "terminal": {
+    "ansi": [
+      "#16181a",
+      "#ff6e5e",
+      "#5eff6c",
+      "#f1ff5e",
+      "#5ea1ff",
+      "#bd5eff",
+      "#5ef1ff",
+      "#ffffff",
+      "#3c4048",
+      "#ff6e5e",
+      "#5eff6c",
+      "#f1ff5e",
+      "#5ea1ff",
+      "#bd5eff",
+      "#5ef1ff",
+      "#ffffff"
+    ],
+    "background": "#16181a",
+    "cursor": "#ffffff",
+    "foreground": "#ffffff",
+    "indexed": {},
+    "selection_background": "#3c4048",
+    "selection_foreground": "#ffffff"
+  },
+  "terminal_source": "extras/ghostty/cyberdream"
+}

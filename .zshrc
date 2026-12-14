@@ -82,6 +82,8 @@ autoload -Uz edit-command-line
 zle -N edit-command-line
 bindkey '^G' edit-command-line
 
+source "$HOME/dotfiles/colorscheme/env.sh"
+
 # FZF
 eval "$(fzf --zsh)"
 

@@ -1,7 +1,7 @@
 font-family = "JetBrainsMono Nerd Font Mono"
 font-family = "Noto Sans Mono CJK KR"
 font-size = 13
-config-file = ?~/dotfiles/colorscheme/current/ghostty.conf
+config-file = ?theme.conf
 
 macos-option-as-alt = true
 macos-titlebar-style = hidden

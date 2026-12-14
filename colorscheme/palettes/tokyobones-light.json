@@ -1,0 +1,166 @@
+{
+  "highlights": {
+    "@function.builtin": {
+      "fg": "#34548c"
+    },
+    "@keyword.exception": {
+      "fg": "#5a4a79"
+    },
+    "@keyword.return": {
+      "fg": "#5a4a79"
+    },
+    "@string.escape": {
+      "fg": "#34548c"
+    },
+    "@type.builtin": {
+      "fg": "#484f6b"
+    },
+    "@variable.parameter": {
+      "fg": "#4a537a"
+    },
+    "Boolean": {
+      "fg": "#333a57"
+    },
+    "Comment": {
+      "fg": "#7c7e89"
+    },
+    "Constant": {
+      "fg": "#5b6694"
+    },
+    "CursorLine": {
+      "bg": "#cdced4"
+    },
+    "Delimiter": {
+      "fg": "#737686"
+    },
+    "DiagnosticError": {
+      "fg": "#8b4351"
+    },
+    "DiagnosticHint": {
+      "fg": "#5a4a79"
+    },
+    "DiagnosticInfo": {
+      "fg": "#34548c"
+    },
+    "DiagnosticWarn": {
+      "fg": "#8f5e14"
+    },
+    "DiffAdd": {
+      "bg": "#a9cec7"
+    },
+    "DiffChange": {
+      "bg": "#c0c6d8"
+    },
+    "DiffDelete": {
+      "bg": "#dfbec3"
+    },
+    "DiffText": {
+      "bg": "#9ba6c2",
+      "fg": "#333a57"
+    },
+    "Error": {
+      "fg": "#8b4351"
+    },
+    "Function": {
+      "fg": "#333a57"
+    },
+    "Identifier": {
+      "fg": "#4a537a"
+    },
+    "Keyword": {
+      "fg": "#5a4a79"
+    },
+    "LineNr": {
+      "fg": "#888b99"
+    },
+    "Normal": {
+      "bg": "#d6d7dc",
+      "fg": "#333a57"
+    },
+    "NormalFloat": {
+      "bg": "#c2c3cb"
+    },
+    "Number": {
+      "fg": "#176775"
+    },
+    "Operator": {
+      "fg": "#14161b"
+    },
+    "PreProc": {
+      "fg": "#5a4a79"
+    },
+    "Special": {
+      "fg": "#34548c"
+    },
+    "Statement": {
+      "fg": "#5a4a79"
+    },
+    "StatusLine": {
+      "bg": "#b9bbc3",
+      "fg": "#333a57"
+    },
+    "String": {
+      "fg": "#5b6694"
+    },
+    "Type": {
+      "fg": "#484f6b"
+    },
+    "Visual": {
+      "bg": "#bbc0d8"
+    }
+  },
+  "name": "tokyobones-light",
+  "nvim": {
+    "background": "light",
+    "family": "zenbones",
+    "scheme": "tokyobones"
+  },
+  "palette": {
+    "bg": "#d6d7dc",
+    "bg1": "#adb0bd",
+    "bg_bright": "#dedfe5",
+    "bg_dim": "#cdcfd4",
+    "blossom": "#5a4a79",
+    "blossom1": "#503875",
+    "fg": "#333a57",
+    "fg1": "#56618d",
+    "leaf": "#34645d",
+    "leaf1": "#26554f",
+    "orange": "#965127",
+    "rose": "#8b4351",
+    "rose1": "#7e3242",
+    "sky": "#176775",
+    "sky1": "#34645d",
+    "water": "#34548c",
+    "water1": "#26467a",
+    "wood": "#8f5e14",
+    "wood1": "#794e0d"
+  },
+  "terminal": {
+    "ansi": [
+      "#d6d7dc",
+      "#8b4351",
+      "#34645d",
+      "#8f5e14",
+      "#34548c",
+      "#5a4a79",
+      "#176775",
+      "#333a57",
+      "#adb0bd",
+      "#7e3242",
+      "#26554f",
+      "#794e0d",
+      "#26467a",
+      "#503875",
+      "#34645d",
+      "#56618d"
+    ],
+    "background": "#d6d7dc",
+    "cursor": "#333a57",
+    "foreground": "#333a57",
+    "indexed": {},
+    "selection_background": "#bbc0d8",
+    "selection_foreground": "#333a57"
+  },
+  "terminal_source": "extras/ghostty/tokyobones_light"
+}

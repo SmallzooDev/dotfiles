@@ -1,0 +1,165 @@
+{
+  "highlights": {
+    "@function.builtin": {
+      "fg": "#9aa6a1"
+    },
+    "@keyword.exception": {
+      "fg": "#c6d5cf"
+    },
+    "@keyword.return": {
+      "fg": "#c6d5cf"
+    },
+    "@string.escape": {
+      "fg": "#9aa6a1"
+    },
+    "@type.builtin": {
+      "fg": "#6e99b2"
+    },
+    "@variable.parameter": {
+      "fg": "#a7b3ae"
+    },
+    "Boolean": {
+      "fg": "#c6d5cf"
+    },
+    "Comment": {
+      "fg": "#536977"
+    },
+    "Constant": {
+      "fg": "#939e99"
+    },
+    "CursorLine": {
+      "bg": "#152128"
+    },
+    "Delimiter": {
+      "fg": "#5b7e94"
+    },
+    "DiagnosticError": {
+      "fg": "#de6e7c"
+    },
+    "DiagnosticHint": {
+      "fg": "#b279a7"
+    },
+    "DiagnosticInfo": {
+      "fg": "#8190d4"
+    },
+    "DiagnosticWarn": {
+      "fg": "#b77e64"
+    },
+    "DiffAdd": {
+      "bg": "#1c2c19"
+    },
+    "DiffChange": {
+      "bg": "#1f2645"
+    },
+    "DiffDelete": {
+      "bg": "#3b2023"
+    },
+    "DiffText": {
+      "bg": "#343f6d",
+      "fg": "#c6d5cf"
+    },
+    "Error": {
+      "fg": "#de6e7c"
+    },
+    "Function": {
+      "fg": "#c6d5cf"
+    },
+    "Identifier": {
+      "fg": "#a7b3ae"
+    },
+    "Keyword": {
+      "fg": "#c6d5cf"
+    },
+    "LineNr": {
+      "fg": "#466273"
+    },
+    "Normal": {
+      "bg": "#0f191f",
+      "fg": "#c6d5cf"
+    },
+    "NormalFloat": {
+      "bg": "#1d2c35"
+    },
+    "Number": {
+      "fg": "#939e99"
+    },
+    "Operator": {
+      "fg": "#e0e2ea"
+    },
+    "PreProc": {
+      "fg": "#c6d5cf"
+    },
+    "Special": {
+      "fg": "#9aa6a1"
+    },
+    "Statement": {
+      "fg": "#c6d5cf"
+    },
+    "StatusLine": {
+      "bg": "#20303a",
+      "fg": "#c6d5cf"
+    },
+    "String": {
+      "fg": "#939e99"
+    },
+    "Type": {
+      "fg": "#6e99b2"
+    },
+    "Visual": {
+      "bg": "#3a3e3d"
+    }
+  },
+  "name": "neobones-dark",
+  "nvim": {
+    "background": "dark",
+    "family": "zenbones",
+    "scheme": "neobones"
+  },
+  "palette": {
+    "bg": "#0f191f",
+    "bg1": "#263945",
+    "bg_stark": "#091217",
+    "bg_warm": "#151f25",
+    "blossom": "#b279a7",
+    "blossom1": "#cf86c1",
+    "fg": "#c6d5cf",
+    "fg1": "#98a39e",
+    "leaf": "#90ff6b",
+    "leaf1": "#a0ff85",
+    "rose": "#de6e7c",
+    "rose1": "#e8838f",
+    "sky": "#66a5ad",
+    "sky1": "#65b8c1",
+    "water": "#8190d4",
+    "water1": "#92a0e2",
+    "wood": "#b77e64",
+    "wood1": "#d68c67"
+  },
+  "terminal": {
+    "ansi": [
+      "#0f191f",
+      "#de6e7c",
+      "#90ff6b",
+      "#b77e64",
+      "#8190d4",
+      "#b279a7",
+      "#66a5ad",
+      "#c6d5cf",
+      "#263945",
+      "#e8838f",
+      "#a0ff85",
+      "#d68c67",
+      "#92a0e2",
+      "#cf86c1",
+      "#65b8c1",
+      "#98a39e"
+    ],
+    "background": "#0f191f",
+    "cursor": "#ceddd7",
+    "foreground": "#c6d5cf",
+    "indexed": {},
+    "selection_background": "#3a3e3d",
+    "selection_foreground": "#c6d5cf"
+  },
+  "terminal_source": "extras/ghostty/neobones_dark"
+}

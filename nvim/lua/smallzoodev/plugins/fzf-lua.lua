@@ -40,7 +40,8 @@ return {
     fzf.setup({
       file_icons = false,
       color_icons = false,
-      fzf_colors = true,
+      fzf_colors = vim.api.nvim_get_hl(0, { name = "Normal", link = false }).bg == nil
+        and { true, bg = "-1", gutter = "-1" } or true,
       hls = {
         path_colnr = "LineNr",
         path_linenr = "LineNr",

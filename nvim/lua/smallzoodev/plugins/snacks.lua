@@ -1,3 +1,5 @@
+local theme_state = vim.fn.fnamemodify(vim.fn.stdpath("state"), ":h")
+if theme_state:sub(1, 1) ~= "/" then theme_state = vim.env.HOME .. "/.local/state" end
 return {
   "folke/snacks.nvim",
   priority = 1000,
@@ -15,6 +17,10 @@ return {
     words = { enabled = true },
     lazygit = {
       configure = false,
+      env = {
+        LG_CONFIG_FILE = vim.fn.expand("~/dotfiles/lazygit/config.yml") .. ","
+          .. theme_state .. "/dotfiles-theme/current/lazygit.yml",
+      },
       win = { position = "float", width = 0.99, height = 0.99 },
     },
     picker = {

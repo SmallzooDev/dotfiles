@@ -17,19 +17,17 @@ config.font = wezterm.font_with_fallback({
 })
 config.font_size = 13
 
-local themes = dofile(wezterm.home_dir .. "/dotfiles/colorscheme/themes.lua")
-
-local function resolve_theme()
-	local ok, stdout = wezterm.run_child_process({ "readlink", wezterm.home_dir .. "/dotfiles/colorscheme/current" })
-	local name = ok and stdout:gsub("%s+", "") or ""
-	return themes[name] or themes["rose-pine"]
+local state_home = os.getenv("XDG_STATE_HOME")
+local state = (state_home and state_home:sub(1, 1) == "/" and state_home or wezterm.home_dir .. "/.local/state") .. "/dotfiles-theme"
+wezterm.add_to_config_reload_watch_list(state .. "/changed")
+local ok, theme = pcall(dofile, state .. "/current/wezterm.lua")
+if ok then
+	for key, value in pairs(theme) do
+		config[key] = value
+	end
+else
+	config.color_scheme = "rose-pine"
 end
-
-local theme = resolve_theme()
-if theme.colors then
-	config.color_schemes = { [theme.wezterm] = theme.colors }
-end
-config.color_scheme = theme.wezterm
 
 config.initial_rows = 45
 config.initial_cols = 180

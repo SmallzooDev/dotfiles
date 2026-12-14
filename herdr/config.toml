@@ -64,7 +64,7 @@ rows = [
 ]
 
 [theme]
-name = "rose-pine"
+name = "terminal"
 auto_switch = false
 
 [ui]

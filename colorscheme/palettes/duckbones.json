@@ -1,0 +1,165 @@
+{
+  "highlights": {
+    "@function.builtin": {
+      "fg": "#5dcd97"
+    },
+    "@keyword.exception": {
+      "fg": "#795ccc"
+    },
+    "@keyword.return": {
+      "fg": "#795ccc"
+    },
+    "@string.escape": {
+      "fg": "#5dcd97"
+    },
+    "@type.builtin": {
+      "fg": "#898fb1"
+    },
+    "@variable.parameter": {
+      "fg": "#c6caa1"
+    },
+    "Boolean": {
+      "fg": "#ebefc0"
+    },
+    "Comment": {
+      "fg": "#5a5f7b"
+    },
+    "Constant": {
+      "fg": "#aeb18d"
+    },
+    "CursorLine": {
+      "bg": "#161926"
+    },
+    "Delimiter": {
+      "fg": "#6d759d"
+    },
+    "DiagnosticError": {
+      "fg": "#e03600"
+    },
+    "DiagnosticHint": {
+      "fg": "#795ccc"
+    },
+    "DiagnosticInfo": {
+      "fg": "#00a3cb"
+    },
+    "DiagnosticWarn": {
+      "fg": "#e39500"
+    },
+    "DiffAdd": {
+      "bg": "#15251c"
+    },
+    "DiffChange": {
+      "bg": "#17232a"
+    },
+    "DiffDelete": {
+      "bg": "#311c1a"
+    },
+    "DiffText": {
+      "bg": "#2a3e48",
+      "fg": "#ebefc0"
+    },
+    "Error": {
+      "fg": "#e03600"
+    },
+    "Function": {
+      "fg": "#ebefc0"
+    },
+    "Identifier": {
+      "fg": "#c6caa1"
+    },
+    "Keyword": {
+      "fg": "#795ccc"
+    },
+    "LineNr": {
+      "fg": "#51587a"
+    },
+    "Normal": {
+      "bg": "#0e101a",
+      "fg": "#ebefc0"
+    },
+    "NormalFloat": {
+      "bg": "#222536"
+    },
+    "Number": {
+      "fg": "#aeb18d"
+    },
+    "Operator": {
+      "fg": "#e0e2ea"
+    },
+    "PreProc": {
+      "fg": "#00a3cb"
+    },
+    "Special": {
+      "fg": "#5dcd97"
+    },
+    "Statement": {
+      "fg": "#795ccc"
+    },
+    "StatusLine": {
+      "bg": "#232738",
+      "fg": "#ebefc0"
+    },
+    "String": {
+      "fg": "#aeb18d"
+    },
+    "Type": {
+      "fg": "#898fb1"
+    },
+    "Visual": {
+      "bg": "#37382d"
+    }
+  },
+  "name": "duckbones",
+  "nvim": {
+    "background": "dark",
+    "family": "zenbones",
+    "scheme": "duckbones"
+  },
+  "palette": {
+    "bg": "#0e101a",
+    "bg1": "#2b2f46",
+    "bg_stark": "#06070f",
+    "bg_warm": "#151722",
+    "blossom": "#795ccc",
+    "blossom1": "#b3a1e6",
+    "fg": "#ebefc0",
+    "fg1": "#b3b692",
+    "leaf": "#5dcd97",
+    "leaf1": "#58db9e",
+    "rose": "#e03600",
+    "rose1": "#ff4821",
+    "sky": "#00a3cb",
+    "sky1": "#00b4e0",
+    "water": "#00a3cb",
+    "water1": "#00b4e0",
+    "wood": "#e39500",
+    "wood1": "#f6a100"
+  },
+  "terminal": {
+    "ansi": [
+      "#0e101a",
+      "#e03600",
+      "#5dcd97",
+      "#e39500",
+      "#00a3cb",
+      "#795ccc",
+      "#00a3cb",
+      "#ebefc0",
+      "#2b2f46",
+      "#ff4821",
+      "#58db9e",
+      "#f6a100",
+      "#00b4e0",
+      "#b3a1e6",
+      "#00b4e0",
+      "#b3b692"
+    ],
+    "background": "#0e101a",
+    "cursor": "#edf2c2",
+    "foreground": "#ebefc0",
+    "indexed": {},
+    "selection_background": "#37382d",
+    "selection_foreground": "#ebefc0"
+  },
+  "terminal_source": "extras/ghostty/duckbones"
+}

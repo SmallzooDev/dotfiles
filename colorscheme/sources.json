@@ -1,0 +1,58 @@
+{
+  "rose-pine": {
+    "repo": "rose-pine/neovim",
+    "commit": "ff483051a47e27d84bdef47703538df1ed9f4a47",
+    "url": "https://codeload.github.com/rose-pine/neovim/tar.gz/ff483051a47e27d84bdef47703538df1ed9f4a47",
+    "sha256": "239e28498db779936668847759bcec1ba859cab4459b8f7f1e41a55a3ff40302",
+    "license": "LICENSE"
+  },
+  "coolnight": {
+    "repo": "folke/tokyonight.nvim",
+    "commit": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
+    "url": "https://codeload.github.com/folke/tokyonight.nvim/tar.gz/cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
+    "sha256": "8b35026b9eda8d9e2f15e3282f91aa92e8a012932ed96c8c95168399d06ce2a8",
+    "license": "LICENSE"
+  },
+  "catppuccin": {
+    "repo": "catppuccin/nvim",
+    "commit": "edefef779ab08ce1a4a404713e3012b0d202bd35",
+    "url": "https://codeload.github.com/catppuccin/nvim/tar.gz/edefef779ab08ce1a4a404713e3012b0d202bd35",
+    "sha256": "92a674e334d9d3905316815fd977af9e127b7bc476b9b7d3798f8a61b8da54e1",
+    "license": "LICENSE.md"
+  },
+  "cyberdream": {
+    "repo": "scottmckendry/cyberdream.nvim",
+    "commit": "39dad901aded43828feb6fbc4f76c8260130fc63",
+    "url": "https://codeload.github.com/scottmckendry/cyberdream.nvim/tar.gz/39dad901aded43828feb6fbc4f76c8260130fc63",
+    "sha256": "cd773caca82832eb936c54ae1448ef6aa7243a10859f8687e5b5a97266de60d2",
+    "license": "LICENSE"
+  },
+  "lackluster": {
+    "repo": "slugbyte/lackluster.nvim",
+    "commit": "70dd682e564784893b984deb51dd5ddd263c8cc7",
+    "url": "https://codeload.github.com/slugbyte/lackluster.nvim/tar.gz/70dd682e564784893b984deb51dd5ddd263c8cc7",
+    "sha256": "68f3942cf8b715d1953e5bbfe480fd1e4d2d4a00afcd8092f2655f1b902be1f1",
+    "license": "LICENSE.md"
+  },
+  "zenbones": {
+    "repo": "zenbones-theme/zenbones.nvim",
+    "commit": "8304d8df9b823ff11e103afa62f38c39f534abe6",
+    "url": "https://codeload.github.com/zenbones-theme/zenbones.nvim/tar.gz/8304d8df9b823ff11e103afa62f38c39f534abe6",
+    "sha256": "812784bc2c47ea54d74bc6327ae3393eb0df905e2609d4b567c552e5edee07b8",
+    "license": "LICENSE"
+  },
+  "github": {
+    "repo": "projekt0n/github-nvim-theme",
+    "commit": "c106c9472154d6b2c74b74565616b877ae8ed31d",
+    "url": "https://codeload.github.com/projekt0n/github-nvim-theme/tar.gz/c106c9472154d6b2c74b74565616b877ae8ed31d",
+    "sha256": "1b686c399f9e519f84366925142aa64b70380c4948aff8e427893098fecbe6d4",
+    "license": "LICENSE"
+  },
+  "lush": {
+    "repo": "rktjmp/lush.nvim",
+    "commit": "9c60ec2279d62487d942ce095e49006af28eed6e",
+    "url": "https://codeload.github.com/rktjmp/lush.nvim/tar.gz/9c60ec2279d62487d942ce095e49006af28eed6e",
+    "sha256": "5420216e3119c4b63b59c504ca49fbc38ea90c378704323adcde5196fc963a29",
+    "license": "LICENSE"
+  }
+}

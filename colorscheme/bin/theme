@@ -1,70 +1,162 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-DOTS="$HOME/dotfiles"
-CS="$DOTS/colorscheme"
-
-themes() {
-  for file in "$CS"/*/ghostty.conf; do
-    local name
-    name="$(basename "$(dirname "$file")")"
-    [ "$name" = current ] || echo "$name"
-  done
-}
-
-current() {
-  basename "$(readlink "$CS/current" 2>/dev/null || echo rose-pine)"
-}
-
-helix_theme() {
-  case "$1" in
-    catppuccin-mocha) echo catppuccin_mocha ;;
-    coolnight) echo tokyonight ;;
-    rose-pine) echo rose_pine ;;
-    *) echo "no Helix built-in theme mapping: $1" >&2; return 1 ;;
-  esac
-}
-
-status() {
-  echo "current: $(current)"
-  echo "themes : $(themes | paste -sd ' ' -)"
-}
-
-apply() {
-  local name="$1"
-  local helix
-  if [ ! -f "$CS/$name/ghostty.conf" ]; then
-    echo "unknown theme: $name" >&2
-    status >&2
-    exit 1
-  fi
-
-  helix="$(helix_theme "$name")"
-  ln -sfn "$name" "$CS/current"
-  sed -i '' "1s/^theme = .*/theme = \"$helix\"/" "$DOTS/helix/config.toml"
-  touch "$DOTS/.wezterm.lua"
-
-  if command -v pkill >/dev/null 2>&1; then
-    pkill -USR1 hx >/dev/null 2>&1 || true
-  fi
-
-  if command -v tmux >/dev/null 2>&1 && tmux info >/dev/null 2>&1; then
-    tmux source-file "$CS/tmux.conf" >/dev/null 2>&1 || true
-  fi
-
-  echo "→ $name"
-  echo "  wezterm·tmux·helix 즉시 반영 · nvim 창 포커스 시 반영 · ghostty ⌘⇧,"
-}
+data="${XDG_DATA_HOME:-$HOME/.local/share}"
+state="${XDG_STATE_HOME:-$HOME/.local/state}"
+[[ "$data" = /* ]] || data="$HOME/.local/share"
+[[ "$state" = /* ]] || state="$HOME/.local/state"
+data+=/dotfiles-theme
+state+=/dotfiles-theme
+name=rose-pine
+mode=opaque
+force=false
+if [ -f "$state/current/name" ]; then
+  read -r name < "$state/current/name"
+  read -r mode < "$state/current/mode"
+fi
+previous="$name/$mode"
 
 case "${1:-status}" in
-  status)
-    status
-    ;;
-  -h|--help)
-    echo "usage: theme [name|status]"
-    status
-    ;;
-  *)
-    apply "$1"
+  list|status|apply|-h|--help)
+    if [ "$#" -gt 1 ]; then
+      printf '이 명령은 추가 인수를 받지 않습니다.\n' >&2
+      exit 2
+    fi
     ;;
 esac
+case "${1:-status}" in
+  list)
+    for directory in "$data/profiles"/*; do
+      [ ! -d "$directory" ] || printf '%s\n' "${directory##*/}"
+    done
+    exit 0
+    ;;
+  status)
+    if [ ! -f "$state/current/name" ]; then
+      printf '아직 선택한 테마가 없습니다.\n'
+      exit 1
+    fi
+    printf '%s %s\n' "$name" "$mode"
+    exit 0
+    ;;
+  -h|--help)
+    printf 'theme list | status | apply | [이름] [--transparent|--opaque]\n'
+    exit 0
+    ;;
+  apply)
+    force=true
+    shift
+    ;;
+esac
+requested_name=
+requested_mode=
+for argument in "$@"; do
+  case "$argument" in
+    --transparent|--opaque)
+      if [ -n "$requested_mode" ]; then
+        printf '투명 모드는 하나만 지정하십시오.\n' >&2
+        exit 2
+      fi
+      mode="${argument#--}"
+      requested_mode="$mode"
+      ;;
+    -*|*[!a-z0-9-]*|'') printf '잘못된 인수: %s\n' "$argument" >&2; exit 2 ;;
+    *)
+      if [ -n "$requested_name" ]; then
+        printf '테마 이름은 하나만 지정하십시오.\n' >&2
+        exit 2
+      fi
+      name="$argument"
+      requested_name="$name"
+      ;;
+  esac
+done
+profile="$data/profiles/$name/$mode"
+if [ ! -f "$profile/name" ]; then
+  printf '생성된 테마가 없습니다: %s\n먼저 colorscheme/build.py build를 실행하십시오.\n' "$name" >&2
+  exit 2
+fi
+if [ "$previous" = "$name/$mode" ] && [ -L "$state/current" ] && [ "$force" = false ]; then
+  printf '%s %s: 이미 적용한 상태입니다.\n' "$name" "$mode"
+  exit 0
+fi
+
+mkdir -p "$state"
+pending="$state/current.$$"
+trap 'rm -f "$pending"' EXIT
+ln -s "$profile" "$pending"
+mv -fh "$pending" "$state/current"
+touch "$state/changed" "$profile/lazygit.yml"
+printf '%s %s\n' "$name" "$mode"
+failed=0
+uid=$UID
+process_names=$'\n'
+while read -r process; do
+  process_names+="${process##*/}"$'\n'
+done <<< "$(ps -U "$uid" -o comm=)"
+
+running() {
+  [[ "$process_names" == *$'\n'"$1"$'\n'* ]]
+}
+
+report() {
+  local label="$1"
+  shift
+  if "$@" >/dev/null; then
+    printf '%s: 적용 요청을 보냈습니다.\n' "$label"
+  else
+    printf '%s: 적용 요청이 실패했습니다. theme apply로 다시 시도하십시오.\n' "$label" >&2
+    failed=1
+  fi
+}
+
+if running wezterm-gui; then
+  printf 'WezTerm: 파일 알림으로 다시 읽습니다.\n'
+fi
+if running tmux; then
+  report tmux tmux source-file "$profile/tmux.conf"
+fi
+if running ghostty || running Ghostty; then
+  report Ghostty osascript <<'APPLESCRIPT'
+tell application "Ghostty"
+  if (count of terminals) > 0 then
+    perform action "reload_config" on item 1 of terminals
+  end if
+end tell
+APPLESCRIPT
+fi
+if running hx; then
+  report Helix pkill -USR1 -u "$uid" -x hx
+fi
+if running lazygit; then
+  printf 'lazygit: 포커스가 돌아오면 다시 읽습니다.\n'
+fi
+if running herdr; then
+  report Herdr herdr server reload-config
+fi
+if running yazi; then
+  report Yazi ya emit-to 0 app:theme
+fi
+if running Rex && command -v rex >/dev/null 2>&1; then
+  rex_local() { (unset REX_SERVER REX_CLIENT; rex --autostart=false --timeout 2s "$@"); }
+  if clients=$(rex_local client ls --json); then
+    ids=$(printf '%s' "$clients" | jq -r --argjson uid "$uid" '.clients[] | select(.info.kind == "app" and .info.platform == "macos" and .principal.transport == "unix" and .principal.uid == $uid and .connection_state == "connected") | .client_id')
+    read -r appearance < "$profile/appearance"
+    if [ -z "$ids" ]; then
+      printf 'Rex: 연결된 로컬 Mac 앱이 없습니다. 앱을 연 뒤 theme apply를 실행하십시오.\n'
+    else
+      while IFS= read -r client; do
+        report Rex rex_local -C "$client" do client.setting.interface.appearance.scheme "value=$appearance"
+        report Rex rex_local -C "$client" do client.theme.import "path=$profile/rex.theme"
+      done <<< "$ids"
+    fi
+  else
+    printf 'Rex: 클라이언트 조회가 실패했습니다.\n' >&2
+    failed=1
+  fi
+else
+  printf 'Rex: 앱을 연 뒤 theme apply로 적용하십시오.\n'
+fi
+printf 'Rex 창 투명도와 blur는 앱 설정에서 조정합니다.\n'
+printf 'Neovim, fzf, bat, delta, OpenCode, Codex, Gemini는 다음 실행에서 읽습니다.\n'
+exit "$failed"

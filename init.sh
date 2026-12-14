@@ -51,16 +51,10 @@ create_symlink "$HOME/dotfiles/karabiner" ~/.config/karabiner
 mkdir -p ~/.config/yazi
 create_symlink "$HOME/dotfiles/yazi/yazi.toml" ~/.config/yazi/yazi.toml
 create_symlink "$HOME/dotfiles/yazi/keymap.toml" ~/.config/yazi/keymap.toml
-create_symlink "$HOME/dotfiles/helix" ~/.config/helix
-create_symlink "$HOME/dotfiles/ghostty" ~/.config/ghostty
 create_symlink "$HOME/dotfiles/starship.toml" ~/.config/starship.toml
-mkdir -p ~/.config/herdr
-create_symlink "$HOME/dotfiles/herdr/config.toml" ~/.config/herdr/config.toml
+mkdir -p ~/.config/rex
+create_symlink "$HOME/dotfiles/rex/init.lua" ~/.config/rex/init.lua
 mkdir -p "$HOME/Library/Application Support/lazygit"
 create_symlink "$HOME/dotfiles/lazygit/config.yml" "$HOME/Library/Application Support/lazygit/config.yml"
-mkdir -p ~/.config/bat/themes
-create_symlink "$HOME/dotfiles/colorscheme/rose-pine/rose-pine.tmTheme" ~/.config/bat/themes/rose-pine.tmTheme
-bat cache --build
-
-[ -e "$HOME/dotfiles/colorscheme/current" ] || ln -sfn rose-pine "$HOME/dotfiles/colorscheme/current"
-"$HOME/dotfiles/colorscheme/bin/theme" "$(basename "$(readlink "$HOME/dotfiles/colorscheme/current")")" >/dev/null 2>&1 || true
+bash "$HOME/dotfiles/colorscheme/install.sh" || exit
+"$HOME/dotfiles/colorscheme/bin/theme" apply

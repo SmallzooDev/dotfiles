@@ -1,0 +1,37 @@
+rex.bind("ctrl+f>shift+s", "client.settings")
+rex.bind("ctrl+f>r", "client.config.reload")
+rex.bind("ctrl+f>p", "client.tab.previous")
+rex.bind("ctrl+f>n", "client.tab.next")
+rex.bind("ctrl+f>enter", "pane.copy_mode.enter")
+rex.bind("alt+v", "pane.copy_mode.enter")
+rex.bind("ctrl+f>v", "pane.split", { direction = "right" })
+rex.bind("ctrl+f>s", "pane.split", { direction = "down" })
+rex.bind("ctrl+f>m", "pane.zoom")
+rex.bind("ctrl+f>h", "pane.resize", { direction = "left" })
+rex.bind("ctrl+f>j", "pane.resize", { direction = "down" })
+rex.bind("ctrl+f>k", "pane.resize", { direction = "up" })
+rex.bind("ctrl+f>l", "pane.resize", { direction = "right" })
+rex.bind("ctrl+f>ctrl+f", "pane.send_key", { key = "ctrl+f" })
+
+rex.mode("resize", { exclusive = true })
+rex.bind("ctrl+f>shift+r", "client.mode.enter", { name = "resize" })
+rex.bind("resize/h", "pane.resize", { direction = "left" })
+rex.bind("resize/j", "pane.resize", { direction = "down" })
+rex.bind("resize/k", "pane.resize", { direction = "up" })
+rex.bind("resize/l", "pane.resize", { direction = "right" })
+rex.bind("resize/enter", "client.mode.exit")
+
+rex.action({
+  name = "apply_appearance",
+  title = "Apply Dotfiles Appearance",
+  run = function()
+    rex.client.queue("client.setting.terminal.typography.font", { value = "JetBrainsMono Nerd Font Mono" })
+    rex.client.queue("client.setting.terminal.typography.size", { value = 13 })
+    rex.client.queue("client.setting.terminal.typography.style", { value = "Regular" })
+    rex.client.queue("client.setting.terminal.advanced_fonts.fallback_fonts", {
+      value = "Noto Sans Mono CJK KR",
+    })
+    rex.client.queue("client.setting.terminal.keyboard.option", { value = "sends_alt" })
+    rex.client.queue("client.setting.terminal.selection.copy_on_select", { value = true })
+  end,
+})

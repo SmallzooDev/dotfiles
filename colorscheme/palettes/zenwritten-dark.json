@@ -1,0 +1,165 @@
+{
+  "highlights": {
+    "@function.builtin": {
+      "fg": "#939393"
+    },
+    "@keyword.exception": {
+      "fg": "#bbbbbb"
+    },
+    "@keyword.return": {
+      "fg": "#bbbbbb"
+    },
+    "@string.escape": {
+      "fg": "#939393"
+    },
+    "@type.builtin": {
+      "fg": "#969696"
+    },
+    "@variable.parameter": {
+      "fg": "#9e9e9e"
+    },
+    "Boolean": {
+      "fg": "#bbbbbb"
+    },
+    "Comment": {
+      "fg": "#686868"
+    },
+    "Constant": {
+      "fg": "#8b8b8b"
+    },
+    "CursorLine": {
+      "bg": "#222222"
+    },
+    "Delimiter": {
+      "fg": "#7c7c7c"
+    },
+    "DiagnosticError": {
+      "fg": "#de6e7c"
+    },
+    "DiagnosticHint": {
+      "fg": "#b279a7"
+    },
+    "DiagnosticInfo": {
+      "fg": "#6099c0"
+    },
+    "DiagnosticWarn": {
+      "fg": "#b77e64"
+    },
+    "DiffAdd": {
+      "bg": "#232d1a"
+    },
+    "DiffChange": {
+      "bg": "#1d2c36"
+    },
+    "DiffDelete": {
+      "bg": "#3e2225"
+    },
+    "DiffText": {
+      "bg": "#324757",
+      "fg": "#bbbbbb"
+    },
+    "Error": {
+      "fg": "#de6e7c"
+    },
+    "Function": {
+      "fg": "#bbbbbb"
+    },
+    "Identifier": {
+      "fg": "#9e9e9e"
+    },
+    "Keyword": {
+      "fg": "#bbbbbb"
+    },
+    "LineNr": {
+      "fg": "#616161"
+    },
+    "Normal": {
+      "bg": "#191919",
+      "fg": "#bbbbbb"
+    },
+    "NormalFloat": {
+      "bg": "#2c2c2c"
+    },
+    "Number": {
+      "fg": "#8b8b8b"
+    },
+    "Operator": {
+      "fg": "#e0e2ea"
+    },
+    "PreProc": {
+      "fg": "#bbbbbb"
+    },
+    "Special": {
+      "fg": "#939393"
+    },
+    "Statement": {
+      "fg": "#bbbbbb"
+    },
+    "StatusLine": {
+      "bg": "#303030",
+      "fg": "#bbbbbb"
+    },
+    "String": {
+      "fg": "#8b8b8b"
+    },
+    "Type": {
+      "fg": "#969696"
+    },
+    "Visual": {
+      "bg": "#404040"
+    }
+  },
+  "name": "zenwritten-dark",
+  "nvim": {
+    "background": "dark",
+    "family": "zenbones",
+    "scheme": "zenwritten"
+  },
+  "palette": {
+    "bg": "#191919",
+    "bg1": "#3d3839",
+    "bg_stark": "#171213",
+    "bg_warm": "#1f1f1f",
+    "blossom": "#b279a7",
+    "blossom1": "#cf86c1",
+    "fg": "#bbbbbb",
+    "fg1": "#8e8e8e",
+    "leaf": "#819b69",
+    "leaf1": "#8bae68",
+    "rose": "#de6e7c",
+    "rose1": "#e8838f",
+    "sky": "#66a5ad",
+    "sky1": "#65b8c1",
+    "water": "#6099c0",
+    "water1": "#61abda",
+    "wood": "#b77e64",
+    "wood1": "#d68c67"
+  },
+  "terminal": {
+    "ansi": [
+      "#191919",
+      "#de6e7c",
+      "#819b69",
+      "#b77e64",
+      "#6099c0",
+      "#b279a7",
+      "#66a5ad",
+      "#bbbbbb",
+      "#3d3839",
+      "#e8838f",
+      "#8bae68",
+      "#d68c67",
+      "#61abda",
+      "#cf86c1",
+      "#65b8c1",
+      "#8e8e8e"
+    ],
+    "background": "#191919",
+    "cursor": "#c9c9c9",
+    "foreground": "#bbbbbb",
+    "indexed": {},
+    "selection_background": "#404040",
+    "selection_foreground": "#bbbbbb"
+  },
+  "terminal_source": "extras/ghostty/zenwritten_dark"
+}
