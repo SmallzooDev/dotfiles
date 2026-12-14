@@ -192,19 +192,7 @@ def render(p, transparent):
         "ghostty.conf": terminal
         + f"background-opacity = {opacity}\nbackground-opacity-cells = true\nbackground-blur = {blur}\n",
     }
-    def tmux_style(match):
-        foreground, separator, background = match.groups()
-        if background == "default":
-            return f"#[fg={foreground}{separator}bg=default{separator}noreverse]"
-        if foreground == "default":
-            foreground = fg
-        return f"#[fg={background}{separator}bg={foreground}{separator}reverse]"
-
-    result["tmux.conf"] = re.sub(
-        r"#\[fg=([^,#]+)(#?,)bg=([^\]]+)\]",
-        tmux_style,
-        (ROOT / "tmux.conf").read_text(),
-    )
+    result["tmux.conf"] = (ROOT / "tmux.conf").read_text()
     wezterm = {
         "colors": {
             "foreground": fg,

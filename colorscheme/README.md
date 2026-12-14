@@ -48,7 +48,7 @@ delta는 원본 테마의 추가와 삭제 줄 색을 유지한다. 변경된 �
 
 Herdr의 상태색과 선택 강조는 내장 테마에 맡긴다. Rose Pine, Catppuccin Mocha와 Latte는 대응하는 내장 테마를 사용한다. Coolnight는 내장 Tokyo Night를 사용한다. 그 외에는 내장 `terminal`로 ANSI 팔레트를 따른다. 창 배경의 투명 여부만 덮어쓴다.
 
-tmux 상태줄은 기존 둥근 모양과 색을 유지한다. 생성한 `tmux.conf`는 색이 있는 부분의 전경과 배경을 바꾸고 `reverse`를 지정한다. Ghostty 1.4.0은 이 칸을 불투명하게 그린다. 설치된 WezTerm은 반전된 칸에도 셀 투명도를 적용하므로 이 방법으로 상태줄만 불투명해지지 않는다. 다른 CLI 앱의 배경 투명도는 유지한다.
+tmux 상태줄은 배경 블록 없이 세션 이름과 창 목록을 세로선으로 구분한다. 세션 앞에는 터미널 아이콘을 두고 확대 중인 창에는 확대 아이콘을 붙인다. 현재 창은 강조색과 굵은 글씨로 표시한다. prefix를 누르면 세션 아이콘과 이름의 색이 바뀐다. 중복되는 오른쪽 경로는 표시하지 않는다. `colorscheme/tmux.conf`를 그대로 사용하며 색상은 터미널 팔레트를 따른다.
 
 ```sh
 PYTHONDONTWRITEBYTECODE=1 ~/.local/share/dotfiles-theme/venv/bin/python ~/dotfiles/colorscheme/verify.py
