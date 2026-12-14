@@ -13,6 +13,17 @@ rex.bind("ctrl+f>k", "pane.resize", { direction = "up" })
 rex.bind("ctrl+f>l", "pane.resize", { direction = "right" })
 rex.bind("ctrl+f>ctrl+f", "pane.send_key", { key = "ctrl+f" })
 
+for key, direction in pairs({ h = "left", j = "down", k = "up", l = "right" }) do
+  rex.bind("ctrl+" .. key, function()
+    local process = rex.block.call("com.superlogical.terminal", "process", {})
+    local name = process and process.foreground and process.foreground.name
+    if not name or name == "nvim" or name == "tmux" or name == "herdr" then
+      return false
+    end
+    return rex.session.focus_direction({ direction = direction, wrap = false }) ~= nil
+  end)
+end
+
 rex.mode("resize", { exclusive = true })
 rex.bind("ctrl+f>shift+r", "client.mode.enter", { name = "resize" })
 rex.bind("resize/h", "pane.resize", { direction = "left" })
