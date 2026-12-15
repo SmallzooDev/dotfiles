@@ -1,12 +1,13 @@
 font-family = "JetBrainsMono Nerd Font Mono"
 font-family = "Noto Sans Mono CJK KR"
-font-size = 13
+font-size = 12
 config-file = ?theme.conf
 
 macos-option-as-alt = true
 macos-titlebar-style = hidden
 window-padding-x = 10
 window-padding-y = 6,10
+unfocused-split-opacity = 1
 
 # background-opacity = 0.75
 # background-blur-radius = 22

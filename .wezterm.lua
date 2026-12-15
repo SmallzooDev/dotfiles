@@ -15,7 +15,7 @@ config.font = wezterm.font_with_fallback({
 	"Noto Sans Mono CJK KR",
 	emoji_font,
 })
-config.font_size = 13
+config.font_size = 12
 
 local state_home = os.getenv("XDG_STATE_HOME")
 local state = (state_home and state_home:sub(1, 1) == "/" and state_home or wezterm.home_dir .. "/.local/state") .. "/dotfiles-theme"

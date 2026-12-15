@@ -37,7 +37,7 @@ rex.action({
   title = "Apply Dotfiles Appearance",
   run = function()
     rex.client.queue("client.setting.terminal.typography.font", { value = "JetBrainsMono Nerd Font Mono" })
-    rex.client.queue("client.setting.terminal.typography.size", { value = 13 })
+    rex.client.queue("client.setting.terminal.typography.size", { value = 12 })
     rex.client.queue("client.setting.terminal.typography.style", { value = "Regular" })
     rex.client.queue("client.setting.terminal.advanced_fonts.fallback_fonts", {
       value = "Noto Sans Mono CJK KR",
@@ -50,6 +50,8 @@ rex.action({
     rex.client.queue("client.setting.interface.toolbar.auto_hide_toolbar", { value = "hidden" })
     rex.client.queue("client.setting.interface.panes.density", { value = "compact" })
     rex.client.queue("client.setting.interface.panes.headers", { value = "hidden" })
+    rex.client.queue("client.setting.interface.inactive_panes.content_opacity", { value = 100 })
+    rex.client.queue("client.setting.interface.inactive_panes.surface_opacity", { value = 100 })
     rex.client.queue("client.setting.notifications.activity.tab_activity", { value = true })
     rex.client.queue("client.setting.notifications.activity.idle_in_activity", { value = true })
     rex.client.queue("client.sidebar.activity.by_priority", {})
