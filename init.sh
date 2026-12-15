@@ -37,6 +37,7 @@ create_symlink() {
     fi
 }
 
+touch "$HOME/.hushlogin"
 create_symlink "$HOME/dotfiles/.zshrc" ~/.zshrc
 create_symlink "$HOME/dotfiles/.zprofile" ~/.zprofile
 create_symlink "$HOME/dotfiles/.ideavimrc" ~/.ideavimrc
@@ -54,6 +55,7 @@ create_symlink "$HOME/dotfiles/yazi/keymap.toml" ~/.config/yazi/keymap.toml
 create_symlink "$HOME/dotfiles/starship.toml" ~/.config/starship.toml
 mkdir -p ~/.config/rex
 create_symlink "$HOME/dotfiles/rex/init.lua" ~/.config/rex/init.lua
+bash "$HOME/dotfiles/rex/setup.sh" || exit
 mkdir -p "$HOME/Library/Application Support/lazygit"
 create_symlink "$HOME/dotfiles/lazygit/config.yml" "$HOME/Library/Application Support/lazygit/config.yml"
 bash "$HOME/dotfiles/colorscheme/install.sh" || exit
