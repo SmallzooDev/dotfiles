@@ -85,7 +85,8 @@ bindkey '^G' edit-command-line
 source "$HOME/dotfiles/colorscheme/env.sh"
 
 # FZF
-eval "$(fzf --zsh)"
+source /opt/homebrew/opt/fzf/shell/key-bindings.zsh
+source /opt/homebrew/opt/fzf/shell/completion.zsh
 
 # Change ALT+C to CTRL+F for directory navigation
 bindkey '^F' fzf-cd-widget
@@ -119,6 +120,7 @@ function y() {
 
 # Initialize Starship prompt
 eval "$(starship init zsh)"
+RPROMPT=''
 
 # mise version manager
 eval "$(mise activate zsh)"

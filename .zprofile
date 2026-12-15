@@ -1,4 +1,3 @@
-eval "$(/opt/homebrew/bin/brew shellenv)"
 
 iterm2_print_user_vars() {
   CPU=$(uname -m)
