@@ -1,3 +1,6 @@
+rex.bind("cmd+p", "client.palette.toggle")
+rex.bind("cmd+l", "pane.go_to")
+
 rex.bind("ctrl+f>shift+s", "client.settings")
 rex.bind("ctrl+f>r", "client.config.reload")
 rex.bind("ctrl+f>p", "client.tab.previous")
