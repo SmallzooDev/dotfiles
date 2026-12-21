@@ -24,6 +24,7 @@ return {
       { "<leader>d", group = "Diff" },
       { "<leader>dm", group = "Merge" },
       { "<leader>D", group = "Debug" },
+      { "<leader>i", group = "IntelliJ" },
       { "<leader>l", group = "LSP" },
       { "<leader>u", group = "UI" },
       { "<leader>n", group = "Next swap" },
