@@ -53,6 +53,8 @@ mkdir -p ~/.config/yazi
 create_symlink "$HOME/dotfiles/yazi/yazi.toml" ~/.config/yazi/yazi.toml
 create_symlink "$HOME/dotfiles/yazi/keymap.toml" ~/.config/yazi/keymap.toml
 create_symlink "$HOME/dotfiles/starship.toml" ~/.config/starship.toml
+mkdir -p ~/.config/hunk
+create_symlink "$HOME/dotfiles/hunk/config.toml" ~/.config/hunk/config.toml
 mkdir -p ~/.config/rex
 create_symlink "$HOME/dotfiles/rex/init.lua" ~/.config/rex/init.lua
 bash "$HOME/dotfiles/rex/setup.sh" || exit

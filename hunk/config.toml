@@ -1,0 +1,13 @@
+theme = "terminal"
+transparent_background = true
+
+wrap_lines = true
+cursor_line = "number"
+menu_bar = false
+hunk_headers = false
+hunk_gap = 1
+animations = false
+prompt_save_view_preferences = false
+
+[vcs]
+watch = true

@@ -118,6 +118,21 @@ function y() {
 	rm -f -- "$tmp"
 }
 
+hk() {
+  (( $# )) || set -- show
+  if [[ ! -t 1 ]]; then
+    command hunk "$@"
+    return
+  fi
+
+  {
+    printf '\033[?2026h'
+    command hunk "$@"
+  } always {
+    printf '\033[?2026l'
+  }
+}
+
 # Initialize Starship prompt
 eval "$(starship init zsh)"
 RPROMPT=''
@@ -152,3 +167,6 @@ func main() {
 EOF
 	"${EDITOR:-nvim}" "$file"
 }
+
+# Added by the Hunk installer (https://hunk.dev)
+export PATH='/Users/kane/.hunk/bin':"$PATH"
